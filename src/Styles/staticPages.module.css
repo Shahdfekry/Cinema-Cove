@@ -1,0 +1,33 @@
+.container {
+  width: 100%;
+  height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  max-width: 700px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid #00ffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  transition: box-shadow 0.3s ease;
+  color: #fff;
+}
+
+.container h1 {
+  color: #00ffff;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.container strong {
+  color: #fff;
+}

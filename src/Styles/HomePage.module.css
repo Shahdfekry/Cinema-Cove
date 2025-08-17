@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.homepage {
+  height: calc(100vh - 70px);
+  box-sizing: border-box;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.homepage p {
+  font-size: 32px;
+  color: #fff;
+  margin: 2rem 10rem;
+  font-family: "Cinzel";
+}

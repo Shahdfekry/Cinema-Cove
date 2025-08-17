@@ -1,0 +1,26 @@
+.container {
+  height: calc(100vh - 70px);
+  width: 100%;
+  padding: 0 1rem;
+  display: flex;
+}
+
+.favorites {
+  padding-top: 2rem;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.emptyMessage {
+  text-align: center;
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  font-weight: 700;
+  color: #00ffff;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+}
